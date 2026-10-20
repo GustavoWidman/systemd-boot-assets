@@ -1,6 +1,6 @@
 let
-  systemdVersion = "261.3";
-  releaseTag = "systemd-v261.3";
+  systemdVersion = "262";
+  releaseTag = "systemd-v262";
   baseUrl = "https://github.com/GustavoWidman/systemd-boot-assets/releases/download/${releaseTag}";
 in {
   inherit systemdVersion releaseTag;
@@ -10,31 +10,31 @@ in {
     bundle = {
       file = "systemd-boot-bundle.tar.gz";
       url = "${baseUrl}/systemd-boot-bundle.tar.gz";
-      hash = "sha256-ivVSNf+WGKuM6ILyV7CXgZ5MsnieUFRPEXw2h+SL4TA=";
+      hash = "sha256-iVQwznRPd3mb5OUUfq8vIve7oZjhYttdrKzYdeSVQrs=";
     };
 
     x64 = {
       file = "systemd-bootx64.efi";
       url = "${baseUrl}/systemd-bootx64.efi";
-      hash = "sha256-kbzPSiQpmQqvReA9hWpo97ACgUOC17VQkG+Poc5vKhk=";
+      hash = "sha256-EbtnaDZs82CK2ePXbQRA7/1k0qQ9c4RY1jGKmeYBqoc=";
     };
 
     aa64 = {
       file = "systemd-bootaa64.efi";
       url = "${baseUrl}/systemd-bootaa64.efi";
-      hash = "sha256-XnN0i0CkZQMg9ICO++zL2D3R/dkK2Pk7/1tr3eI6kcU=";
+      hash = "sha256-dqW7ogMi1JKfNcYIGZ8h+AMXrgBoBTFcohU4LN70x1s=";
     };
 
     manifest = {
       file = "manifest.json";
       url = "${baseUrl}/manifest.json";
-      hash = "sha256-eskSNr6+e1pJZN1j1OCbeNrvEjW8XZuWqzT2tFZS8do=";
+      hash = "sha256-bKa2AM/TwAJYnc19ElZxOSLSVa/9YnzpZfCJXYwLwU4=";
     };
 
     checksums = {
       file = "SHA256SUMS";
       url = "${baseUrl}/SHA256SUMS";
-      hash = "sha256-Z1Qow4jgQfvvqoU3PXBrq7GsOcTw6y8+TRWPkIR9GoU=";
+      hash = "sha256-IJivrqdb1LmxvLGSX0e+B14eJEl1qXL85m5eWQfNUlw=";
     };
   };
 }
